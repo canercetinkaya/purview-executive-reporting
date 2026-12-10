@@ -14,6 +14,12 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-0F172A?style=flat-square" alt="MIT Lisansı" /></a>
 </p>
 
+## Önce örneğe bakın
+
+[Contoso aylık rapor dosyası](samples/Contoso_Ornek_Purview_Aylik_Rapor.html) · [Contoso haftalık özet dosyası](samples/Contoso_Ornek_Purview_Haftalik_Rapor.html)
+
+İkisi de sentetik örnek. GitHub dosya görünümünden **Download raw file** ile indirin ve tarayıcıda açın. Örnekleri görmek için oturum açmanız, tenant’a bağlanmanız veya kurulum yapmanız gerekmez.
+
 ---
 
 **Purview Executive Reporting**, Microsoft Purview ortamları için **haftalık operasyon özeti (1 sayfa A4)** ve **aylık kapsamlı yönetici ve teknik rapor (4 sayfa A4, önceki dönem trend kıyaslamalı)** üreten, **Windows Task Scheduler** ile tam otomatik çalışan saf PowerShell raporlama servisidir.
@@ -46,7 +52,7 @@ Web sunucusu, veritabanı, Docker, Power BI veya Power Automate gerektirmez. Do�
 ### Haftalık Operasyon Özeti (`-Mode Weekly` — 1 Sayfa A4)
 - Tek sayfada 6 KPI kartı, dikkat gerektiren başlıklar, en çok eşleşen DLP kuralları, en çok DLP/denetim tetikleyen kullanıcılar, hassasiyet etiketi kullanım özeti ve veri kaynağı sağlık matrisi.
 
-### Hazır Örnek Raporlar (`samples/`)
+### İndirilebilir sentetik örnekler (`samples/`)
 - [Örnek Aylık 4 Sayfalık Purview Raporu (HTML)](samples/Contoso_Ornek_Purview_Aylik_Rapor.html)
 - [Örnek Haftalık 1 Sayfalık Purview Özeti (HTML)](samples/Contoso_Ornek_Purview_Haftalik_Rapor.html)
 
