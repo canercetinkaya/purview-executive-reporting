@@ -16,11 +16,6 @@
 
 ## Önce örneğe bakın
 
-<p align="center">
-  <a href="./samples/Contoso_Ornek_Purview_Aylik_Rapor.html"><img src="./assets/workbench/monthly.svg" width="222" height="44" alt="Aylık örnek rapor" /></a>
-  <a href="./samples/Contoso_Ornek_Purview_Haftalik_Rapor.html"><img src="./assets/workbench/weekly.svg" width="222" height="44" alt="Haftalık örnek rapor" /></a>
-</p>
-
 [Contoso aylık rapor dosyası](samples/Contoso_Ornek_Purview_Aylik_Rapor.html) · [Contoso haftalık özet dosyası](samples/Contoso_Ornek_Purview_Haftalik_Rapor.html)
 
 İkisi de sentetik örnek. GitHub dosya görünümünden **Download raw file** ile indirin ve tarayıcıda açın. Örnekleri görmek için oturum açmanız, tenant’a bağlanmanız veya kurulum yapmanız gerekmez.
